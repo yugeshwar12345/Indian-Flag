@@ -1,0 +1,28 @@
+.parent
+{
+    height: 300px;
+    width: 400px;
+    background-color: white;
+    
+}
+.child1
+{
+    height: 100px;
+    background-color: orangered;
+}
+.child2
+{
+    height: 100px;
+    background-color: white;
+    
+}
+.child3
+{
+    height: 100px;
+    background-color: green;
+    
+}
+.center-img {
+    display: block;
+    margin: auto;
+}
